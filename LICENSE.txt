@@ -1,0 +1,182 @@
+UZ | O'ZBEK TILIDA
+QWATLAB OCHIQ EKOTIZIM LITSENZIYASI (QOEL-1.0)
+Dastur versiyasi: QwatLab: EV Environment & Ecology & Economy v1.1.4 
+Fayl nomi: qwt_ev_environment_economy.py
+Mualliflik huquqi (c) 2026, QwatLab Research Group.
+QwatLab ekotizimining bazaviy dasturiy guvohnomalari:
+- DGU 63675 (QwatLab MADE - Multi-physics Automotive Digital-Engine)
+- DGU 69148 (QwatLab EGAD - GPS (GPX/KML/XLSX/CSV data) Analyzer)
+O'zbekiston Respublikasi Intellektual mulk agentligi.
+
+QwatLab: EV Environment & Economy (TTW) (qwt_ev_environment_economy.py) -
+issiq-quruq iqlim sharoitida jamoat transporti turlari (Damas II CNG/Benzin,
+12 m Euro-5 Dizel avtobus, 12 m Euro-5 CNG avtobus va 12 m LFP Elektrobus)
+uchun Tank-to-Wheel (TTW) solishtirma energiya samaradorligi (Wh/pkm, GWh),
+IPCC stexiometrik uglerod balansi, LFP batareya degradatsiyasi (SOH, E_usable,
+n_chg), 2026-yil O'zbekiston kalendari asosidagi yo'lovchi oqimi hamda
+Spearman Global Sezgirlik Tahlilini (GSA) 0.5 yildan 20.0 yilgacha bo'lgan
+davrda ehtimoliy (CRN Monte Carlo) baholash uchun mo'ljallangan global, ochiq
+va abadiy bepul ilmiy dasturiy platformadir (OAK 05.05.01).
+
+Ushbu litsenziya QwatLab: EV Environment & Ecology & Economy v1.1.4  (yagona-faylli
+Streamlit/CLI versiyasi) hamda uning kelgusidagi barcha yangilanishlari va
+modulli kengaytmalari uchun to'liq amal qiladi.
+
+Dasturdan foydalanish, uni yuklab olish, o'zgartirish kiritish yoki tarqatish
+orqali siz quyidagi huquqiy shartlarga to'liq rozi bo'lasiz:
+
+1. GLOBAL HAMKORLIK VA JAMOAAVIY RIVOJLANTIRISH
+Dasturiy ta'minot hamma uchun ochiqdir. Har qanday jismoniy shaxs, ta'lim
+muassasasi, ilmiy markaz yoki korporatsiya QwatLab: EV Environment & Economy
+(TTW) dasturidan bepul foydalanish, uni o'rganish, tahlil qilish va unga
+asoslangan holda yangi ilmiy ishlanmalar yaratish huquqiga ega. Platforma
+butun dunyo hamjamiyatining jamoaviy hissasi orqali rivojlanadi.
+
+2. YAGONA EKOTIZIMGA MAJBURIY HISSA QO'SHISH (YOPIQ MAXFIYLIKKA TAQIQ)
+QwatLab markazlashgan yagona global ekotizim sifatida ishlaydi. Agar siz yoki
+tashkilotingiz dastur kodini o'zgartirsa, TTW energiya-emissiya, kalendar
+yoki LFP degradatsiya algoritmlarini optimallashtirsa yoxud yangi matematik/
+fizik modellar yaratsa, ushbu barcha funksional yaxshilanishlarni aynan ushbu
+Litsenziya shartlari ostida QwatLab'ning rasmiy loyiha omboriga (repository)
+ochiq holda taqdim etishga huquqiy jihatdan majbursiz. Dastur kodini yopiq
+holda saqlash yoki alohida yopiq loyiha (closed fork) sifatida ajratib olish
+qat'iyan taqiqlanadi.
+
+3. DASTURNING ABADIY BEPULLIGI VA KODNI TIJORATLASHTIRISH TAQIQLANISHI
+QwatLab: EV Environment & Economy (TTW) dasturiy ta'minoti, uning boshlang'ich
+kodi, modullari, hosilaviy kodlari va kutubxonalari abadiy bepul bo'lib qoladi.
+QwatLab kodining o'zini sotish, uni pullik yopiq dasturlar tarkibiga qo'shish,
+pullik bulutli xizmat (SaaS) sifatida taqdim etish yoki dasturiy kodning
+o'zidan qandaydir shaklda bevosita moliyaviy daromad olish qat'iyan man etiladi.
+
+4. JISMONIY MAHSULOTLAR VA AMALIY LOYIHALAR UCHUN CHEKLOVSIZ FOYDALANISH
+Foydalanuvchilarga QwatLab: EV Environment & Economy (TTW) orqali olingan
+simulyatsiya natijalari, energiya va emissiya hisob-kitoblari hamda batareya
+zaryadlash sikli baholaridan jismoniy mahsulotlar va infratuzilma loyihalarini
+(masalan, elektr avtobus parklari, depo zaryadlash infratuzilmasi, batareya
+tizimlari va shahar transportini elektrlashtirish dasturlari) tadqiq qilish,
+loyihalash, sinash, ishlab chiqarish va joriy etish uchun hech qanday to'lov
+yoki ulush (royalti) to'lamasdan bepul foydalanishga to'liq ruxsat beriladi.
+
+5. ETIK TAMOYILLAR, INSON HUQUQLARI VA ATROF-MUHITNI MUHOFAZA QILISH
+- Inson hayoti va huquqlari: Dasturiy ta'minotdan inson hayotiga, sog'lig'iga,
+  jismoniy daxlsizligiga va asosiy inson huquqlariga qasddan zarar yetkazuvchi
+  har qanday faoliyat, loyihalar, qurol-yarog'lar yoki tizimlar uchun
+  foydalanish qat'iyan man etiladi.
+- Atrof-muhit va ekologiya muhofazasi: Dasturiy ta'minotdan atrof-muhitga,
+  bioxilma-xillikka va tabiiy ekologik tizimlarga qasddan yoki og'ir tiklab
+  bo'lmaydigan zarar yetkazuvchi faoliyat uchun foydalanish taqiqlanadi.
+- Barqaror rivojlanish: Dasturdan foydalanish va uni amaliyotga tatbiq etish
+  ekologik xavfsizlik, energiya samaradorligi va global barqaror rivojlanish
+  (sustainable development) tamoyillariga to'liq mos bo'lishi shart.
+
+6. MUALLIFLIK HUQUQI VA HISSA QO'SHUVCHILAR E'TIROFI
+Dastlabki mualliflik huquqlari hamda O'zbekiston Respublikasi Intellektual mulk
+agentligi tomonidan QwatLab ekotizimining tayanch modullariga berilgan rasmiy
+ro'yxatdan o'tish guvohnomalari (DGU 63675 - QwatLab MADE va DGU 69148 -
+QwatLab EGAD) doimiy ravishda saqlanadi. Rasmiy omborga tasdiqlangan
+o'zgartirishlar yoki yangi modullarni taqdim etgan har bir tadqiqotchi,
+dasturchi yoki muhandis loyihaning rasmiy CONTRIBUTORS.md faylida hammuallif
+hamda hissa qo'shuvchi sifatida doimiy va rasman qayd etiladi.
+
+7. ILMIY CHEGARA VA JAVOBGARLIKDAN VOZ KECHISH
+Ushbu dastur qat'iy Tank-to-Wheel (TTW) chegarasida (transport vositasining
+ichki energiya tizimi) hisob-kitob bajaradi; elektr tarmog'i generatsiya
+zanjiri (WTT) faqat xom elektr talabi (MWh_el/yil) va analitik CI_BE chegarasi
+(g CO2/kWh_el) ko'rinishida baholanadi.
+DASTURIY TA'MINOT "MAVJUD HOLICHA" (AS IS), HECH QANDAY KAFOLATLARSIZ TAQDIM
+ETILADI. MUALLIFLAR VA HUQUQ EGALARI DASTURDAN FOYDALANISH YOKI FOYDALANA
+OLMASLIK NATIJASIDA YUZAGA KELISHI MUMKIN BO'LGAN HAR QANDAY ZARAR, MA'LUMOTLAR
+YO'QOLISHI YOKI BOSHQA OQIBATLAR UCHUN JAVOBGAR BO'LMAYDI.
+
+================================================================================
+
+EN | ENGLISH
+QWATLAB OPEN ECOSYSTEM LICENSE (QOEL-1.0)
+Software Version: QwatLab: EV Environment & Ecology & Economy v1.1.4 
+Source File: qwt_ev_environment_economy.py
+Copyright (c) 2026, QwatLab Research Group.
+Foundational QwatLab Ecosystem Registration Certificates:
+- DGU 63675 (QwatLab MADE - Multi-physics Automotive Digital-Engine)
+- DGU 69148 (QwatLab EGAD - GPS (GPX/KML/XLSX/CSV data) Analyzer)
+Intellectual Property Agency of the Republic of Uzbekistan.
+
+QwatLab: EV Environment & Economy (TTW) (qwt_ev_environment_economy.py) is an
+open-access, global, forever-free scientific platform designed for probabilistic
+(CRN Monte Carlo) Tank-to-Wheel (TTW) energy efficiency (Wh/pkm, GWh), exact
+IPCC stoichiometric CO2 balance, LFP battery degradation (SOH, E_usable, daily
+charging cycles n_chg), 2026 Uzbekistan calendar-weighted demand modeling, and
+Spearman Global Sensitivity Analysis (GSA) across 0.5 to 20.0 year horizons
+for urban/suburban transit fleets (OAK 05.05.01).
+
+This License applies fully to QwatLab: EV Environment & Ecology & Economy v1.1.4 
+(single-file Streamlit/CLI edition) and all subsequent updates or modular
+extensions.
+
+By accessing, downloading, modifying, or using the Software, you agree to be
+bound by the following legally binding terms:
+
+1. GLOBAL OPEN COLLABORATION AND CONTINUOUS DEVELOPMENT
+The Software is open to everyone. Any individual, educational institution,
+research entity, or corporation has the right to use, study, analyze, and build
+upon QwatLab: EV Environment & Economy (TTW). The platform evolves through
+collective global contributions.
+
+2. MANDATORY CONTRIBUTION TO THE UNIFIED ECOSYSTEM (NO CLOSED FORKS)
+QwatLab operates strictly as a unified, centralized global ecosystem. If you or
+your organization modify the codebase, optimize TTW energy/emission, calendar,
+or LFP degradation algorithms, or develop new mathematical or physical models
+based on this Software, you are legally obligated to publish and submit all
+functional improvements back to the official QwatLab project repository under
+this exact License. Maintaining private, closed-source derivative versions or
+proprietary forks of the Software is strictly prohibited.
+
+3. FOREVER-FREE SOFTWARE AND STRICT NON-COMMERCIALIZATION OF CODE
+The QwatLab: EV Environment & Economy (TTW) software, its source code, modules,
+derivative code, and libraries are forever free of charge. You are strictly
+prohibited from selling the QwatLab codebase, embedding it into paid
+proprietary software, wrapping it as a paid cloud service (SaaS), or monetizing
+the software code itself in any manner.
+
+4. UNRESTRICTED COMMERCIALIZATION OF PHYSICAL PRODUCTS AND PROJECTS
+Users are granted full authorization to use the simulation results, energy and
+emission calculations, fleet sizing diagnostics, and models generated by this
+Software to research, design, test, manufacture, and deploy physical end-
+products and transit infrastructure (e.g., electric bus fleets, depot charging
+systems, battery packs, and urban transit electrification programs) without any
+royalty obligations or fees owed to the QwatLab project.
+
+5. ETHICAL SAFEGUARDS, HUMAN RIGHTS, AND ENVIRONMENTAL PROTECTION
+- Human Rights and Life: It is strictly prohibited to use, modify, or deploy
+  the Software for any activities, projects, weapons, or systems designed to
+  cause intentional harm to human life, health, physical integrity, or
+  fundamental human rights.
+- Environmental and Ecological Protection: It is strictly prohibited to use the
+  Software for activities that result in intentional or severe unmitigated harm,
+  degradation, or destruction of natural ecosystems, biodiversity, and the
+  environment.
+- Sustainability Mandate: All deployment and utilization of the Software must
+  strictly comply with ecological safety standards and global principles of
+  sustainable development.
+
+6. PERMANENT AUTHORSHIP RECOGNITION AND CREDIT
+The original authorship and official software registration certificates issued
+by the Intellectual Property Agency of the Republic of Uzbekistan for the core
+QwatLab ecosystem modules (DGU 63675 - QwatLab MADE and DGU 69148 - QwatLab
+EGAD) remain permanently preserved. Any individual, academic, or corporate
+engineer who submits validated code modifications or new functional modules to
+the official repository will be permanently recognized as an official co-author
+and contributor in the project's CONTRIBUTORS.md file.
+
+7. SCIENTIFIC BOUNDARY AND DISCLAIMER OF WARRANTY AND LIABILITY
+This Software operates strictly within the Tank-to-Wheel (TTW) boundary
+(internal vehicle energy system); upstream electricity generation (WTT) is
+excluded except for raw depot electricity demand (MWh_el/yr) and the analytical
+break-even grid carbon intensity threshold CI_BE (g CO2/kWh_el).
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

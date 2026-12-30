@@ -1,0 +1,24 @@
+# QwatLab: EV Environment & Ecology & Economy v1.1.4  - Verified Dependencies (Python 3.12+)
+# Program 5 in the QwatLab Ecosystem (OAK Specialty 05.05.01)
+# Foundational Ecosystem Certificates: QwatLab MADE (DGU 63675) & QwatLab EGAD (DGU 69148)
+#
+# IZOH / NOTE (Streamlit Community Cloud & Local):
+# - GitHub / Streamlit Cloud ga joylashda ushbu faylni requirements.txt nomi bilan
+#   ombor ildiziga (repository root) qo'yish kifoya.
+# - Dastur to'liq pure-NumPy Spearman GSA va CRN Monte Carlo (N=10,000) dvigateliga
+#   ega (SciPy talab qilinmaydi; --self-test ~8-12 soniyada bajariladi).
+# - 600 DPI nashr grafiklari ushbu dastur eksport qilgan Plotter_Ready_Data.json /
+#   CSV / XLSX fayllari asosida alohida QwatLab Plotter dasturida yaratiladi.
+
+# Interactive Web App UI (Streamlit Community Cloud & Local)
+streamlit>=1.36.0
+
+# Core Probabilistic Monte Carlo Engine (CRN, Pure-NumPy Spearman GSA) & DataFrames
+numpy>=1.26.0
+pandas>=2.2.0
+
+# In-App Interactive Preview Charts (displayModeBar=False)
+plotly>=5.22.0
+
+# Styled 12-Sheet Excel (.xlsx) Export & Menu 2 Pre-Filled Template I/O
+openpyxl>=3.1.2

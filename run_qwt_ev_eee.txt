@@ -1,0 +1,1 @@
+python -m streamlit run qwt_ev_eee_v1_1_4.py
